@@ -1,0 +1,29 @@
+/* White content card sitting on the light-blue app background (same as the
+   FAQ / Nouveautés pages). */
+.card {
+  margin: 2rem 0;
+  padding: 0 3rem;
+  background-color: var(--background-default-grey);
+  border: 1px solid var(--border-default-grey);
+  border-radius: 8px;
+}
+
+/* "Référence de l'erreur" box under the 500 explanation. */
+.reference {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-bottom: 2.5rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--background-alt-grey);
+  border-radius: 4px;
+}
+
+.reference p {
+  margin: 0;
+}
+
+.reference code {
+  font-size: 0.875rem;
+}

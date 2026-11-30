@@ -13,9 +13,8 @@ import { useSidebarNav } from "@/modules/chat/useSidebarNav";
 import { externalLinkComponents } from "@/modules/common/markdownComponents";
 import communityIllustration from "./community.svg";
 import chatStyles from "@/modules/chat/Chat.module.css";
+import { SUPPORT_URL } from "@/constants";
 import styles from "./Faq.module.css";
-
-const SUPPORT_URL = "https://tally.so/r/jao5z4";
 
 type FaqEntry = { question: string; answer: string };
 

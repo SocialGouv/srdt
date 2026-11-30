@@ -55,6 +55,9 @@ export const DOMAIN_TO_DEPARTMENT: Record<string, string> = Object.fromEntries(
   EMAIL_DOMAIN_CONFIG.map((c) => [c.domain, c.department])
 );
 
+/** Support form (Tally), linked from the FAQ and the error pages. */
+export const SUPPORT_URL = "https://tally.so/r/jao5z4";
+
 export const MAX_RERANK = 64;
 export const K_RERANK = 10;
 export const K_RERANK_CODE = 5;
