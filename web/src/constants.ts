@@ -45,6 +45,10 @@ export const EMAIL_DOMAIN_CONFIG: { domain: string; department: string }[] = [
   { domain: "drieets.gouv.fr", department: "DRIEETS" },
   { domain: "dreets.gouv.fr", department: "DREETS" },
   { domain: "sg.social.gouv.fr", department: "SG Social" },
+  {
+    domain: "externes.sg.social.gouv.fr",
+    department: "SG Social (externes)",
+  },
 ];
 
 // Derived: list of allowed email domains for access control
