@@ -93,6 +93,7 @@ lint-api:
     - if: $CI_COMMIT_BRANCH
   before_script:
     - apt-get update -qq && apt-get install -y -qq --no-install-recommends git libatomic1 > /dev/null
+    - printf '[nodeenv]\nnode = 22.12.0\n' > ~/.nodeenvrc
     - pip install --no-cache-dir poetry
     - cd api
     - poetry install --no-interaction
@@ -144,6 +145,7 @@ ingestion-check:
     - if: $CI_COMMIT_BRANCH
   before_script:
     - apt-get update -qq && apt-get install -y -qq --no-install-recommends libatomic1 > /dev/null
+    - printf '[nodeenv]\nnode = 22.12.0\n' > ~/.nodeenvrc
     - pip install --no-cache-dir uv==0.9.5
     - cd ingestion
     - uv sync --frozen
