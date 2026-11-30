@@ -8,4 +8,4 @@ data:
   ALBERT_MODEL_NAME: mistral-medium-3-5
   NEXTAUTH_URL: https://web-srdt-preprod.ovh.fabrique.social.gouv.fr
   PROCONNECT_ENV: integration
-  DEFAULT_MODEL_FAMILY: albert
+  DEFAULT_MODEL_FAMILY: mistral
