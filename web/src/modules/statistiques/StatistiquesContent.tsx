@@ -4,7 +4,7 @@ import { LayoutWrapper } from "@/modules/layout/LayoutWrapper";
 import { fr } from "@codegouvfr/react-dsfr";
 
 const METABASE_DASHBOARD_URL =
-  "https://metabase-prod-srdt.ovh.fabrique.social.gouv.fr/public/dashboard/4b85eb05-647a-4b73-80b0-90ae6be7857d";
+  "https://metabase-srdt-prod.env-01m70caqvdsfx5nryw73agnscj.prod.atlas-prod.public-cloud.social.gouv.fr/public/dashboard/4b85eb05-647a-4b73-80b0-90ae6be7857d";
 
 export function StatistiquesContent() {
   return (

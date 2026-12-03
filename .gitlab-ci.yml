@@ -56,6 +56,10 @@ stages:
   - deploy
   - release
 
+variables:
+  PIC_PROXY: "http://proxyweb.intranet.social.gouv.fr:8002"
+  PIC_NO_PROXY: "pic.sg.social.gouv.fr,pic-registry.sg.social.gouv.fr,localhost,127.0.0.1"
+
 workflow:
   auto_cancel:
     on_new_commit: interruptible
@@ -120,9 +124,15 @@ python-hook:
   allow_failure: true
   rules:
     - if: $CI_COMMIT_BRANCH
+  variables:
+    HTTP_PROXY: $PIC_PROXY
+    HTTPS_PROXY: $PIC_PROXY
+    NO_PROXY: $PIC_NO_PROXY
+    http_proxy: $PIC_PROXY
+    https_proxy: $PIC_PROXY
+    no_proxy: $PIC_NO_PROXY
   before_script:
-    - npm install -g corepack@latest
-    - corepack enable
+    - npm install -g pnpm@10.27.0
     - cd web
     - pnpm install --frozen-lockfile
 
@@ -190,6 +200,13 @@ build:
         BUILD_DOCKERFILE: "Dockerfile"
   variables:
     BUILD_TAGS: "sha-$CI_COMMIT_SHA,$CI_COMMIT_REF_SLUG"
+    BUILD_ARGS: |
+      HTTP_PROXY=$PIC_PROXY
+      HTTPS_PROXY=$PIC_PROXY
+      NO_PROXY=$PIC_NO_PROXY
+      http_proxy=$PIC_PROXY
+      https_proxy=$PIC_PROXY
+      no_proxy=$PIC_NO_PROXY
   rules: *build-rules
 
 # ---------------------------------------------------------------------------
